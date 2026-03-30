@@ -41,6 +41,10 @@ By using this software, you agree to these terms. See [LICENSE.md](LICENSE.md) f
 - **Core Dependency**: `httpx` for asynchronous HTTP requests
 - **Transport**: Standard input/output communication following MCP specifications
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/quentincody-catalysishub-mcp-server).
+
 ## Setup & Installation
 
 1. **Clone the repository**:
